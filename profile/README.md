@@ -1,1 +1,1 @@
-![SouthHydroMet](profile/southhydromet_banner.jpg)
+![SouthHydroMet](southhydromet_banner.jpg)
